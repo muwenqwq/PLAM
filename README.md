@@ -1,6 +1,6 @@
 # 智学工坊 EduAgent Studio
 
-EduAgent Studio 是面向“中国软件杯 A3 赛题”的个性化资源生成与学习多智能体系统。项目实现名称为 **EduAgent Studio**，前期 URD/SRS 文档中使用的 **LearnAgent-A3** 为同一项目的赛题阶段名称。正式提交时建议统一命名为“智学工坊 EduAgent Studio”。
+EduAgent Studio 是面向“中国软件杯 A3 赛题”的个性化资源生成与学习多智能体系统。
 
 ## 项目背景
 
